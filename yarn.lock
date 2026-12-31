@@ -3258,9 +3258,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vuetify/v0@npm:^1.2.3":
-  version: 1.5.0
-  resolution: "@vuetify/v0@npm:1.5.0"
+"@vuetify/v0@npm:^1.5.1":
+  version: 1.5.1
+  resolution: "@vuetify/v0@npm:1.5.1"
   peerDependencies:
     "@adobe/leonardo-contrast-colors": ">=1.0.0"
     "@ant-design/colors": ">=7.0.0"
@@ -3294,7 +3294,7 @@ __metadata:
       optional: true
     vue-i18n:
       optional: true
-  checksum: 10c0/c949acfe9bb57715abb5ab62f9c90013bcc6a433fc13a85d5c67e14895ea87f88a6f471bfd629e804d22c91a95127080efe8aac0e87cf71f57f9910654fa16c7
+  checksum: 10c0/ade7a05f940651972d5ce733cbec7c1b4ee27af25ccde13bad22f00d1d3d34576738d237645504f8c9ee80b5eb5c23a19d1dcac2e2f8a0f6eef9518134385ee9
   languageName: node
   linkType: hard
 
@@ -7687,10 +7687,10 @@ __metadata:
   linkType: hard
 
 "vuetify@npm:^4.0.0":
-  version: 4.4.2
-  resolution: "vuetify@npm:4.4.2"
+  version: 4.4.3
+  resolution: "vuetify@npm:4.4.3"
   dependencies:
-    "@vuetify/v0": "npm:^1.2.3"
+    "@vuetify/v0": "npm:^1.5.1"
   peerDependencies:
     typescript: ">=5.4"
     vite-plugin-vuetify: ">=2.1.0"
@@ -7703,7 +7703,7 @@ __metadata:
       optional: true
     webpack-plugin-vuetify:
       optional: true
-  checksum: 10c0/4e396cee6df29b81a7526ecf143c2a7e05a5df0f5c300afb8f95f54f94e3e53f1b8849b636849561254202f853a86dc2c1afe30c41761705eed99c6ac79e697a
+  checksum: 10c0/03a8717d0c1457eb3b8d6d5f544622326fed3bb138e9e76548b3bdca6c7185d8f0f05a5f0e16a659530c3aa23bd1add6f666b5eaca2ea3e226e8a3e4dd6c5758
   languageName: node
   linkType: hard
 
